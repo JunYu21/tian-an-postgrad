@@ -1,3 +1,6 @@
+<img width="1275" height="704" alt="image" src="https://github.com/user-attachments/assets/98a5bca2-3b2f-466d-8aa9-7fb3e0fd5d2b" />
+
+
 # 题岸 · 考研备考台
 
 个人考研备考工作台：今日待办、多文档分屏学习、资料助手与资料后台。
